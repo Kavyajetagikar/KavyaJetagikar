@@ -41,5 +41,5 @@ Full Stack Java with Web Development Intern, Learn Hub (Oct – Nov 2023)
 B.E. in Computer Science Engineering, V.P. Dr. P.G. Halakatti College of Engineering and Technology (2025)
 
 📫 Connect with Me
-LinkedIn
+LinkedIn: https://www.linkedin.com/in/kavyajetagikar
 Gmail: kavyajetagikar@gmail.com
